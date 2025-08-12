@@ -1,0 +1,30 @@
+# environment.yml
+
+# # 1. 기존 auto-gptq 라이브러리 삭제
+# pip uninstall auto-gptq -y
+
+# 2. 성능 최적화 부품(CUDA extension)을 포함하여 재설치
+# pip install auto-gptq --no-build-isolation
+
+
+name: pcn_i1
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1 
+  - pandas
+  - numpy
+  - pip
+  - pip:
+    - transformers
+    - bitsandbytes
+    - accelerate
+    - autoawq      # AWQ 실행을 위해 추가
+    - auto-gptq    # GPTQ 실행을 위해 추가
+    - optimum      # GPTQ 실행에 필요
