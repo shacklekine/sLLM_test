@@ -1,0 +1,20 @@
+# environment.yml
+
+name: pcn_i1
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1 
+  - pandas
+  - numpy
+  - pip
+  - pip:
+    - transformers
+    - bitsandbytes
+    - accelerate

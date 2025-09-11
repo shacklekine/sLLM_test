@@ -1,0 +1,16 @@
+﻿모델,정밀도,프롬프트,입력 토큰,생성 토큰 수_평균,생성 토큰 수_표준편차,모델 로드 VRAM(GB),추론 피크 VRAM(GB)_평균,TTFT(초)_평균,TTFT(초)_표준편차,TPS(tok/s)_평균,TPS(tok/s)_표준편차
+meta-llama/Llama-3.2-3B-Instruct,BF16,prompt_0k.txt,60,512,0.00,5.98,6.08,0.089,0.0005,34.73,0.12
+meta-llama/Llama-3.2-3B-Instruct,BF16,prompt_1k.txt,1049,444,39.10,5.98,6.18,0.079,0.0019,34.68,0.09
+meta-llama/Llama-3.2-3B-Instruct,BF16,prompt_2k.txt,2090,512,0.00,5.98,6.36,0.119,0.0019,34.67,0.10
+meta-llama/Llama-3.2-3B-Instruct,BF16,prompt_3k.txt,3116,512,0.00,5.98,6.54,0.151,0.0008,34.56,0.09
+meta-llama/Llama-3.2-3B-Instruct,BF16,prompt_4k.txt,4158,512,0.00,5.98,6.72,0.195,0.0007,34.87,0.06
+meta-llama/Llama-3.2-3B-Instruct,INT8,prompt_0k.txt,60,512,0.00,3.37,3.46,0.404,0.0102,8.54,0.05
+meta-llama/Llama-3.2-3B-Instruct,INT8,prompt_1k.txt,1049,443,48.03,3.37,3.59,0.298,0.0033,8.38,0.04
+meta-llama/Llama-3.2-3B-Instruct,INT8,prompt_2k.txt,2090,512,0.00,3.37,3.81,0.334,0.0058,8.26,0.04
+meta-llama/Llama-3.2-3B-Instruct,INT8,prompt_3k.txt,3116,512,0.00,3.37,4.02,0.388,0.0084,8.28,0.05
+meta-llama/Llama-3.2-3B-Instruct,INT8,prompt_4k.txt,4158,504,14.09,3.37,4.24,0.440,0.0098,8.31,0.04
+meta-llama/Llama-3.2-3B-Instruct,INT4,prompt_0k.txt,60,512,0.00,2.10,2.19,0.209,0.0095,16.24,0.09
+meta-llama/Llama-3.2-3B-Instruct,INT4,prompt_1k.txt,1049,457,34.63,2.10,2.31,0.142,0.0007,16.39,0.08
+meta-llama/Llama-3.2-3B-Instruct,INT4,prompt_2k.txt,2090,501,32.01,2.10,2.48,0.178,0.0064,16.43,0.06
+meta-llama/Llama-3.2-3B-Instruct,INT4,prompt_3k.txt,3116,498,23.10,2.10,2.65,0.218,0.0091,16.31,0.07
+meta-llama/Llama-3.2-3B-Instruct,INT4,prompt_4k.txt,4158,512,0.00,2.10,2.83,0.263,0.0104,16.30,0.04
